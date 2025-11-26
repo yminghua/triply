@@ -1,9 +1,5 @@
-# f25_team_1
-Repository for f25_team_1
-
-## Project Specification
-
-The project specification and sprint planning are documented in: [f25_team_1 Kanban Board](https://github.com/orgs/cmu-webapps/projects/44)
+# Triply
+AI Trip Planner
 
 ## Frameworks, Packages, and External Resources
 
@@ -28,8 +24,3 @@ The project specification and sprint planning are documented in: [f25_team_1 Kan
 
 - [Unsplash API (for fetching relevant photos)](https://unsplash.com/documentation#search-photos)
 - [Mapbox Documentation (for map and search features)](https://docs.mapbox.com/)
-
-### AI Tools
-
-- ChatGPT
-- GitHub Copilot
